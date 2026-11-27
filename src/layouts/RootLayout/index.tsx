@@ -81,7 +81,7 @@ const RootLayout = ({ children }: Props) => {
       {/* {metaConfig.type !== "Paper" && <Header />} */}
       <Header fullWidth={false} />
       <main className="mx-auto w-full max-w-[1120px] px-4 pb-20 md:pb-4">{children}</main>
-      <footer className="mx-auto w-full max-w-[1120px] px-4 py-8">
+      <footer className="mx-auto w-full max-w-[1120px] px-4 pt-8 pb-28 md:pb-8">
         <Footer />
       </footer>
       <RequestFAB />
