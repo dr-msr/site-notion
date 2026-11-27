@@ -25,7 +25,7 @@ I provide comprehensive leadership for health tech initiatives, guiding projects
 
 ## Healthcare Education & Communications
 
-I provide high-quality medical writing services, translating complex clinical information into clear, accurate, and engaging content. My services include the preparation of scientific manuscripts for publication, creating educational materials to improve health literacy among patients and the public, and developing compelling healthcare articles for various audiences.
+I provide high-quality medical writing services, translating complex clinical information into clear, accurate, and engaging content. My services include the preparation of scientific manuscripts for publication, creating educational materials to improve health literacy among patients and the public, and developing compelling healthcare articles for various audiences. I also edit and proofread health content, including English to Malay translations, so that it reads naturally to a Malaysian reader.
 
 ---
 
