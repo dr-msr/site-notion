@@ -36,6 +36,12 @@ class MyDocument extends Document {
               />
             </>
           )}
+          <script
+            defer
+            src="https://stat.drmsr.dev/script.js"
+            data-website-id="b931ae78-2aab-4cee-804b-900dd40ceb1e"
+            data-domains="drmsr.dev"
+          />
         </Head>
         <body>
           <Main />
