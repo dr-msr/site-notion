@@ -16,9 +16,12 @@ Good news to close the year: **MYDS WP**, our open-source WordPress theme for th
 
 Anyone running WordPress can now install it for free, straight from the dashboard: **Appearance > Themes > Add New Theme**, then search for **MYDS WP**.
 
-- Theme page: [wordpress.org/themes/myds-wp](https://wordpress.org/themes/myds-wp/)
-- Source code: [github.com/dr-msr/myds-wp](https://github.com/dr-msr/myds-wp)
-- Live demo: [myds-wp.drmsr.dev](https://myds-wp.drmsr.dev)
+**See it live and get started: [myds-wp.drmsr.dev](https://myds-wp.drmsr.dev)**
+
+Also on:
+
+- WordPress.org theme directory: [wordpress.org/themes/myds-wp](https://wordpress.org/themes/myds-wp/)
+- GitHub: [github.com/dr-msr/myds-wp](https://github.com/dr-msr/myds-wp)
 
 ---
 
@@ -79,18 +82,23 @@ We could not find a published figure for how many **.gov.my** websites run on Wo
 - Among United States **.gov** websites whose content management system W3Techs can identify, **WordPress is used by 32.0%**, the largest share of any system ([W3Techs, 19 December 2026](https://w3techs.com/technologies/segmentation/tld-gov-/content_management)).
 - Among Malaysian **.my** websites whose content management system W3Techs can identify, **WordPress is used by 74.3%** ([W3Techs, 19 December 2026](https://w3techs.com/technologies/segmentation/tld-my-/content_management)).
 
-WordPress is clearly not going away from public-sector and Malaysian websites. If yours runs on it, you can move towards MYDS without changing platforms. **Feel free to use our theme.**
+WordPress is clearly not going away from public-sector and Malaysian websites. If yours runs on it, you can move towards MYDS without changing platforms. **Feel free to use our theme: [myds-wp.drmsr.dev](https://myds-wp.drmsr.dev).**
 
 ---
 
 ## Get MYDS WP
 
+**Start here: [myds-wp.drmsr.dev](https://myds-wp.drmsr.dev)**, the live demo of every MYDS WP page and component.
+
+To install it on your own site:
+
 1. In your WordPress dashboard, go to **Appearance > Themes > Add New Theme**.
 2. Search for **MYDS WP**, then select **Install** and **Activate**.
 3. Create a new page and pick one of the nine MYDS starter pages.
 
-- Theme page: [wordpress.org/themes/myds-wp](https://wordpress.org/themes/myds-wp/)
+Also on:
+
+- WordPress.org theme directory: [wordpress.org/themes/myds-wp](https://wordpress.org/themes/myds-wp/)
 - Source code, issues and documentation: [github.com/dr-msr/myds-wp](https://github.com/dr-msr/myds-wp)
-- Live demo: [myds-wp.drmsr.dev](https://myds-wp.drmsr.dev)
 
 Found a bug, or want a component we have not covered yet? Open an issue or a pull request on GitHub. And if you launch a site with MYDS WP, tell us. We would love to see it.

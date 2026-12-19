@@ -25,6 +25,7 @@ const NavBar: React.FC<Props> = ({ isScrolled = false }) => {
     { id: 3, name: "Clinical", to: "/clinical" },
     { id: 4, name: "Consultancy", to: "/consultancy" },
     { id: 5, name: "Training", to: "/training" },
+    { id: 6, name: "MYDS WP", to: "https://myds-wp.drmsr.dev/" },
   ]
 
   const handleBack = () => {
